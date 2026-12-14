@@ -1,0 +1,9 @@
+== hand-calculated cases ==
+hand cases passed: 10
+== random differential tests vs heapq Prim ==
+random cases passed: 320
+== large performance case ==
+large case: V=100000, E=1000000, answer=5942003, wall_time=3.324s (including subprocess startup)
+ALL TESTS PASSED
+total tests passed: 331
+a34bff5 Add Kruskal MST solver, tests, and README
